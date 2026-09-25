@@ -1,0 +1,15 @@
+{
+  "name": "evm-sig-witness",
+  "version": "0.1.0",
+  "description": "Honest ECDSA signature-hygiene scanner for EVM calldata — extracts standard and EIP-2098 compact signatures and verifies duplicate-r candidates before reporting them.",
+  "type": "commonjs",
+  "main": "scan.cjs",
+  "bin": { "evm-sig-witness": "scan.cjs" },
+  "scripts": {
+    "test": "node scan.cjs --self-test"
+  },
+  "keywords": ["ecdsa", "nonce-reuse", "eip-2098", "evm", "ethereum", "base", "arbitrum", "security", "signature-malleability", "permit2"],
+  "license": "MIT",
+  "author": "StillOS Digital Holdings LLC",
+  "engines": { "node": ">=18" }
+}

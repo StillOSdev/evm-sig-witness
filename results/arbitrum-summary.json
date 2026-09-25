@@ -1,0 +1,14 @@
+{
+  "chain": "arbitrum",
+  "rpc": "https://arb1.arbitrum.io/rpc",
+  "scanned_at": "2026-09-25T18:52:18.824Z",
+  "tip_block": 508851367,
+  "blocks_scanned": 600,
+  "block_errors": 0,
+  "tx_scanned": 3162,
+  "embedded_sigs": 880,
+  "compact_sigs": 606,
+  "distinct_r": 456,
+  "CONFIRMED_key_leak_candidates": 1,
+  "note": "CONFIRMED = same r, different full-entropy s, standard v, after killing copies/anchors. Disclosure decision, never a sweep."
+}

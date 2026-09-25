@@ -1,0 +1,14 @@
+{
+  "chain": "base",
+  "rpc": "https://mainnet.base.org",
+  "scanned_at": "2026-09-25T18:52:34.747Z",
+  "tip_block": 51786459,
+  "blocks_scanned": 600,
+  "block_errors": 0,
+  "tx_scanned": 138663,
+  "embedded_sigs": 51752,
+  "compact_sigs": 30236,
+  "distinct_r": 21595,
+  "CONFIRMED_key_leak_candidates": 20,
+  "note": "CONFIRMED = same r, different full-entropy s, standard v, after killing copies/anchors. Disclosure decision, never a sweep."
+}

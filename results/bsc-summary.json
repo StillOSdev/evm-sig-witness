@@ -1,0 +1,14 @@
+{
+  "chain": "bsc",
+  "rpc": "https://bsc-dataseed1.binance.org",
+  "scanned_at": "2026-09-25T18:51:23.124Z",
+  "tip_block": 123999928,
+  "blocks_scanned": 400,
+  "block_errors": 0,
+  "tx_scanned": 24497,
+  "embedded_sigs": 19669,
+  "compact_sigs": 17081,
+  "distinct_r": 3992,
+  "CONFIRMED_key_leak_candidates": 4,
+  "note": "CONFIRMED = same r, different full-entropy s, standard v, after killing copies/anchors. Disclosure decision, never a sweep."
+}
