@@ -42,7 +42,7 @@ const CHAINS = {
   bsc: 'https://bsc-dataseed1.binance.org',
 };
 
-const OUT_ROOT = '/home/marcus/state/mcp-census/nested-sig-scan-v2';
+const OUT_ROOT = process.env.OUT_ROOT || path.join(__dirname, 'results');
 
 async function rpc(url, method, params) {
   const r = await fetch(url, {
