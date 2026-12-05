@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this record, please cite it."
+authors:
+  - family-names: Still
+    given-names: Marcus
+    affiliation: Still OS Digital Holdings LLC
+    email: info@stillosdigitalholdings.com
+title: "evm-sig-witness: ECDSA signature-hygiene scanner for EVM calldata"
+type: software
+license: MIT
+repository-code: https://github.com/StillOSdev/evm-sig-witness
+keywords:
+  - "ECDSA"
+  - "cryptography"
+  - "EVM"
+  - "security"
+date-released: 2026-12-05
+version: 1.0.0
