@@ -1,5 +1,7 @@
 # evm-sig-witness
 
+[![test](https://github.com/StillOSdev/evm-sig-witness/actions/workflows/test.yml/badge.svg)](https://github.com/StillOSdev/evm-sig-witness/actions/workflows/test.yml)
+
 An honest scanner for **ECDSA signature hygiene in EVM calldata** — the signatures
 forwarded *inside* router / Permit2 / multicall calls, where application and relayer
 code signs, not the wallet.
